@@ -1,7 +1,7 @@
 title: "ML Metrics — The Definitive Reference"
 description: "The definitive reference guide for selecting and using evaluation metrics in machine learning — with a focus on tensor-level debugging."
 baseurl: "/metrics"
-url: "https://karam-nus.github.io"
+url: "https://divine-benevolence.github.io"
 
 markdown: kramdown
 highlighter: rouge
