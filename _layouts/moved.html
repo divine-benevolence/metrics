@@ -1,0 +1,4 @@
+<!DOCTYPE html>
+{%- assign p = page.to | split: "#" -%}{%- capture u -%}{{ p[0] | append: ".html" | relative_url }}#{{ p[1] }}{%- endcapture -%}
+<html lang="en"><head><meta charset="UTF-8"><title>{{ page.title }} has moved</title><meta name="robots" content="noindex"><link rel="canonical" href="{{ p[0] | append: '.html' | absolute_url }}"><meta http-equiv="refresh" content="0; url={{ u }}"><script>location.replace("{{ u }}");</script></head>
+<body><p>{{ page.title }} has moved to <a href="{{ u }}">its new page</a>.</p></body></html>

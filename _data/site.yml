@@ -1,0 +1,14 @@
+short: Metrics
+brand: Weights & Measures
+key: met
+default_theme: day
+themes: [[day, Enamel], [sepia, Sepia], [night, Night], [signature, Bottle], [blueprint, Blueprint], [phosphor, Phosphor], [amber, Amber], [neon, Neon]]
+fonts: "https://fonts.googleapis.com/css2?family=Encode+Sans:wdth,wght@75..125,300..900&family=Faustina:ital,wght@0,400..800;1,400..800&family=Red+Hat+Mono:wght@400..700&display=swap"
+prose_a: Serif
+prose_b: Sans
+prev: Previous bench
+next: Next bench
+ten_title: Told to a ten-year-old
+search_hint: "Search: recall, AUC, calibration, FID, outliers…"
+glossary_url: /glossary
+colophon: "Set in Encode Sans and Faustina. Every number is computed on the page; the code is compared with scikit-learn, pycocotools, sacreBLEU, jiwer and scikit-image."

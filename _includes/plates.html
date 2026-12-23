@@ -1,0 +1,6 @@
+{%- comment -%} Data plates of every instrument in group include.g {%- endcomment -%}
+<div class="plates wide">
+{%- for m in site.data.meters %}{% if m.g == include.g %}
+<section class="dp" id="m-{{ m.id }}"><div class="dp-d" data-dial="{{ m.v }}" data-best="{{ m.best }}" data-lo="{{ m.lo | escape }}" data-hi="{{ m.hi | escape }}"></div><div class="dp-b"><h3>{{ m.n }}{% if m.a %} <small>{{ m.a }}</small>{% endif %}</h3><p class="dp-q">{{ m.q }}</p><dl><dt>Formula</dt><dd class="fx">{{ m.f | escape }}</dd><dt>Reach for it</dt><dd>{{ m.use }}</dd><dt>Cannot see</dt><dd>{{ m.blind }}</dd><dt>In Python</dt><dd><code>{{ m.py | escape }}</code></dd></dl></div></section>
+{%- endif %}{% endfor %}
+</div>

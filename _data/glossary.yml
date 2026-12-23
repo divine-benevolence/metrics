@@ -1,0 +1,48 @@
+- {"t": "Metric", "d": "A rule that turns a model’s results into a number you can compare.", "u": "/choosing", "a": ["metrics"]}
+- {"t": "Loss", "d": "The number that training makes smaller. It needs smooth slopes, so it is often not the metric you care about.", "u": "/choosing"}
+- {"t": "Baseline", "d": "The score of a very simple method, such as always saying no. A model that does not beat it is not worth having.", "u": "/choosing", "a": ["baselines"]}
+- {"t": "Ground truth", "d": "The answers taken as correct in a test. They come from people or from later events, and contain mistakes too.", "u": "/big_picture"}
+- {"t": "Threshold", "d": "The score from which on you say yes. You choose it, not the model.", "u": "/thresholds", "a": ["thresholds"]}
+- {"t": "Confusion matrix", "d": "The table of four counts: found, missed, false alarms, left alone.", "u": "/classes"}
+- {"t": "Precision", "d": "Of everything the model flagged, the share that was right.", "u": "/classes"}
+- {"t": "Recall", "d": "Of everything it should have found, the share it found. Also called sensitivity.", "u": "/classes", "a": ["sensitivity"]}
+- {"t": "Specificity", "d": "Of all the harmless cases, the share that was left alone.", "u": "/classes"}
+- {"t": "False alarm", "d": "Something flagged that should not have been. A false positive.", "u": "/classes", "a": ["false alarms", "false positive"]}
+- {"t": "Prevalence", "d": "How common the thing you look for is.", "u": "/classes"}
+- {"t": "F1", "d": "The harmonic mean of precision and recall. Low if either is low.", "u": "/classes"}
+- {"t": "MCC", "d": "A correlation between prediction and truth that uses all four counts, from −1 to 1.", "u": "/classes"}
+- {"t": "Macro average", "d": "The average over classes, each counting once, however rare.", "u": "/classes"}
+- {"t": "Micro average", "d": "The average over items, so common classes decide.", "u": "/classes"}
+- {"t": "Outlier", "d": "A value far from the others. Sometimes an error in the data, sometimes the most important case.", "u": "/numbers", "a": ["outliers"]}
+- {"t": "Median", "d": "The middle value when all are sorted. Half lie above, half below.", "u": "/numbers"}
+- {"t": "Quantile", "d": "The value below which a given share of cases falls. The 0.9 quantile is enough on nine days in ten.", "u": "/numbers", "a": ["quantiles"]}
+- {"t": "ROC curve", "d": "Recall plotted against the false-alarm rate, for every threshold.", "u": "/thresholds"}
+- {"t": "AUC", "d": "Area under a curve. For the ROC curve: how often a random positive scores above a random negative.", "u": "/thresholds", "a": ["ROC AUC"]}
+- {"t": "Average precision", "d": "The area under the precision–recall curve.", "u": "/thresholds"}
+- {"t": "Calibration", "d": "Whether stated chances come true as often as stated.", "u": "/calibration", "a": ["calibrated"]}
+- {"t": "Reliability diagram", "d": "A chart of what was said against what happened. On the diagonal is honest.", "u": "/calibration"}
+- {"t": "Proper score", "d": "A score that you expect to do best at by saying what you believe.", "u": "/calibration", "a": ["proper"]}
+- {"t": "Temperature scaling", "d": "Dividing all scores by one number, so that confidence fits the facts. Decisions stay the same.", "u": "/calibration"}
+- {"t": "Coverage", "d": "How often the stated range contains the truth.", "u": "/calibration"}
+- {"t": "Conformal prediction", "d": "A way to give any model ranges with a guaranteed coverage, using held-back data.", "u": "/calibration"}
+- {"t": "Gain", "d": "How useful one result is, in a ranked list.", "u": "/ranking"}
+- {"t": "Discount", "d": "The factor by which a result counts less the lower it stands.", "u": "/ranking"}
+- {"t": "Retriever", "d": "The part of a system that fetches candidate documents before another part reads them.", "u": "/ranking"}
+- {"t": "IoU", "d": "Intersection over union: the shared area divided by the area covered by either.", "u": "/boxes", "a": ["intersection over union"]}
+- {"t": "Dice", "d": "Twice the shared area over the sum of both areas. The F1 score of pixels.", "u": "/masks"}
+- {"t": "mAP", "d": "Mean average precision. For detectors, the average over classes and often over overlap limits.", "u": "/boxes"}
+- {"t": "Decibel", "d": "A logarithmic scale for ratios. 20 dB is a factor of ten in size, 6 dB a factor of two.", "u": "/tensors", "a": ["decibels", "dB"]}
+- {"t": "Reference", "d": "The human answer that a machine’s answer is compared with.", "u": "/text", "a": ["references"]}
+- {"t": "Paraphrase", "d": "The same meaning in other words.", "u": "/text"}
+- {"t": "Tokenizer", "d": "The part that cuts text into the pieces a language model works with.", "u": "/text", "a": ["tokenizers"]}
+- {"t": "Perplexity", "d": "The average surprise of a language model, expressed as a number of equally likely choices.", "u": "/text"}
+- {"t": "Embedding", "d": "A list of numbers that stands for a word, a picture or a text. Similar things get similar lists.", "u": "/tensors", "a": ["embeddings"]}
+- {"t": "Tensor", "d": "A block of numbers with any number of dimensions.", "u": "/tensors", "a": ["tensors"]}
+- {"t": "Tolerance", "d": "How large a difference you accept as equal.", "u": "/tensors"}
+- {"t": "Standard error", "d": "How much a score would typically vary if you repeated the test with new questions.", "u": "/doubt", "a": ["standard errors"]}
+- {"t": "Confidence interval", "d": "A range built so that it contains the true value in, say, 95% of tests.", "u": "/doubt", "a": ["95% interval", "95% intervals"]}
+- {"t": "Bootstrap", "d": "Finding out how uncertain a score is by drawing again and again from your own data.", "u": "/doubt"}
+- {"t": "Paired test", "d": "A comparison of two models on the same items, which removes the luck they share.", "u": "/doubt"}
+- {"t": "Leakage", "d": "When information that will be missing in real use slips into training or testing.", "u": "/traps"}
+- {"t": "Contamination", "d": "When test questions were part of a language model’s training text.", "u": "/traps"}
+- {"t": "Simpson’s paradox", "d": "When a trend in every group reverses once the groups are added up.", "u": "/traps"}

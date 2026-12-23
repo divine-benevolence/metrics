@@ -1,0 +1,40 @@
+- part: Start here
+  line: 0
+  pages:
+    - { title: Home, url: / }
+    - { title: The Big Picture, url: /big_picture }
+    - { title: The Instrument Cabinet, url: /cabinet }
+- part: Before you measure
+  line: 1
+  pages:
+    - { n: 1, title: Choosing an instrument, url: /choosing }
+- part: Measuring predictions
+  line: 2
+  pages:
+    - { n: 2, title: Numbers, url: /numbers }
+    - { n: 3, title: Yes or no, url: /classes }
+    - { n: 4, title: Where to draw the line, url: /thresholds }
+    - { n: 5, title: "How sure is it?", url: /calibration }
+    - { n: 6, title: Ranked lists, url: /ranking }
+- part: Measuring pictures and words
+  line: 3
+  pages:
+    - { n: 7, title: Boxes, url: /boxes }
+    - { n: 8, title: Shapes, url: /masks }
+    - { n: 9, title: Pictures, url: /images }
+    - { n: 10, title: Words, url: /text }
+- part: Measuring machinery
+  line: 4
+  pages:
+    - { n: 11, title: Two tensors, url: /tensors }
+- part: Measuring the measurement
+  line: 5
+  pages:
+    - { n: 12, title: "Real or luck?", url: /doubt }
+    - { n: 13, title: How numbers mislead, url: /traps }
+- part: At the back
+  line: 0
+  pages:
+    - { title: The test bench, url: /labs }
+    - { title: Glossary, url: /glossary }
+    - { title: Sources & Further Reading, url: /sources }
