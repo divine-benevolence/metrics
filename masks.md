@@ -24,6 +24,8 @@ All three shapes above have a Dice score of 0.90. One has a hole, one is slightl
 
 <div class="lab" data-lab="shape"></div>
 
+<details class="walk" id="walk-segmetrics" data-walk="vision/segmetrics"><summary>Dice, IoU and mIoU: grading a mask</summary></details>
+
 ## Edge
 
 **Boundary F1** walks along both outlines and asks how much of each lies within a small distance of the other. You choose that distance. Two experts who trace the same organ differ by a pixel or two, so that is a sensible tolerance. In medicine nearly the same idea is called surface Dice or NSD.

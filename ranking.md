@@ -36,6 +36,8 @@ The logarithm is a convention that has worked well. No experiment says that peop
 **Two NDCGs.** Some code uses the grade itself as the gain, some uses 2 to the power of the grade, minus 1. With grades of 0 to 3 that turns 1, 2, 3 into 1, 3, 7. The results differ a good deal. scikit-learn uses the grade as it is. Say which you used.
 </div>
 
+<details class="walk" id="walk-ndcg" data-walk="ml/ndcg"><summary>NDCG: good results belong at the top</summary></details>
+
 ## Labels are the weak point
 
 To know recall, you must know every good item in the collection. Nobody does. In practice only some items have been judged, and those that have not are counted as bad. A new system that finds good things nobody had looked at is punished for it.
@@ -60,6 +62,8 @@ print("NDCG at 3", round(ndcg_score(gain, shown, k=3), 3))
 NDCG      0.632
 NDCG at 3 0.185
 ```
+
+<details class="walk" id="walk-rag" data-walk="lm/rag"><summary>Retrieval: find the passages before answering</summary></details>
 
 ## Instruments for ranked lists
 

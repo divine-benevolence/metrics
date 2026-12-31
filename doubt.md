@@ -26,6 +26,8 @@ Near 0% or 100%, or with few questions, use the **Wilson interval**, which never
 
 For metrics without a formula, such as F1, AUC or NDCG, use the **bootstrap**. Draw as many items as you have, with replacement, and compute the score. Do that a thousand times. The middle 95% of the results is your interval. It needs five lines of code and no theory. With only a few dozen items it is too optimistic.
 
+<details class="walk" id="walk-bootstrap" data-walk="ml/bootstrap"><summary>The bootstrap: how sure is this number?</summary></details>
+
 ## Same questions, better test
 
 If both models answered the same questions, most of the luck cancels out. Questions that both got right, or both got wrong, say nothing about which is better. Only the rest count.

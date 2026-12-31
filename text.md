@@ -28,6 +28,10 @@ These scores were designed to be averaged over thousands of sentences, to compar
 **If you report BLEU**, use sacreBLEU and print its signature line. BLEU depends on how the text is cut into words. Matt Post showed in 2018 that this alone can move the score by more than the improvements papers claim.
 </div>
 
+<details class="walk" id="walk-bleu" data-walk="ml/bleu"><summary>BLEU: counting shared word groups</summary></details>
+
+<details class="walk" id="walk-wer" data-walk="media/wer"><summary>Word error rate: how many edits to the right sentence?</summary></details>
+
 ## Learning to mark
 
 **BERTScore** compares words by their meaning vectors, so “escape” can match “run away”. **COMET** and **MetricX** go further: they are networks trained on many thousands of marks that people gave to translations. For translation they are now the main automatic scores.
@@ -66,6 +70,10 @@ for hyp in ["the patient should take this medicine with milk",
 BLEU   61  ROUGE-L 0.94  WER 0.11  the patient should take this medicine with milk
 BLEU    0  ROUGE-L 0.42  WER 0.89  do not give the patient this drug together with dairy
 ```
+
+<details class="walk" id="walk-lmloss" data-walk="lm/lmloss"><summary>The language-model loss: how surprised was the model?</summary></details>
+
+<details class="walk" id="walk-entropy" data-walk="ml/entropy"><summary>Entropy, cross-entropy and KL divergence</summary></details>
 
 ## Instruments for words
 

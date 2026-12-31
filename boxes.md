@@ -22,6 +22,8 @@ src: [coco, cocoapi, giou, diou, tide, hota, torchvision, voc]
 
 The relatives with extra letters exist for training. **GIoU** subtracts the empty space in the smallest box around both. **DIoU** subtracts the distance between centres. **CIoU** adds the shape. Report plain IoU, whatever you trained on.
 
+<details class="walk" id="walk-iou" data-walk="vision/iou"><summary>IoU, GIoU, DIoU, CIoU: how well do two boxes agree?</summary></details>
+
 ## Average precision
 
 The recipe for one class has four steps.
@@ -34,6 +36,8 @@ The recipe for one class has four steps.
 <div class="lab" data-lab="hunt"></div>
 
 Average over the classes and you have **mAP**. The COCO benchmark also averages over ten overlap limits from 0.50 to 0.95, and calls the result simply AP. The older Pascal VOC contest used only 0.5. When a paper says “mAP”, look for which. **AP50** and **AP75** are the values at one limit.
+
+<details class="walk" id="walk-ap" data-walk="vision/ap"><summary>Average precision: from ranked boxes to one number</summary></details>
 
 ## Odd habits
 
@@ -63,6 +67,8 @@ print("GIoU", [round(v, 2) for v in generalized_box_iou(cat, guess)[0].tolist()]
 IoU  [0.16, 0.0, 0.0]
 GIoU [0.01, -0.25, -0.61]
 ```
+
+<details class="walk" id="walk-kalman" data-walk="vision/kalman"><summary>Kalman filter: guess where the box goes, then correct</summary></details>
 
 ## Instruments for boxes
 

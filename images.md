@@ -26,6 +26,8 @@ If there is one correct picture, as in compression or noise removal, compare wit
 
 There is a trade here that no training removes. When detail is truly lost, a restorer can play safe and blur, which scores well on PSNR, or invent plausible detail, which looks better and scores worse. Decide which you need. A medical scan should not contain invented detail.
 
+<details class="walk" id="walk-psnr" data-walk="media/psnr"><summary>PSNR and SSIM: how good is the copy?</summary></details>
+
 ## Compared with a crowd
 
 A generated picture has no original. So people compare crowds: do ten thousand generated pictures, taken together, resemble ten thousand real ones?
@@ -58,6 +60,8 @@ for name, b in [("moved by one pixel", np.roll(a, 1, axis=1)), ("a little bright
 moved by one pixel   PSNR 22.9 dB   SSIM 0.92
 a little brighter    PSNR 20.0 dB   SSIM 0.98
 ```
+
+<details class="walk" id="walk-contrastive" data-walk="lm/contrastive"><summary>CLIP: match pictures and sentences in one table</summary></details>
 
 ## Instruments for pictures
 

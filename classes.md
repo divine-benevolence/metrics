@@ -36,6 +36,8 @@ With the starting values, the test finds 90% of ill people and clears 95% of hea
 
 So **precision measured on a balanced test set is fiction** if the real world is not balanced. Test on the real mix, or recompute with the real share.
 
+<details class="walk" id="walk-confusion" data-walk="ml/confusion"><summary>From four counts to every classification score</summary></details>
+
 ## More than two classes
 
 With several classes you get one precision and one recall for each, and then have to average. The way you average matters more than which metric you chose.

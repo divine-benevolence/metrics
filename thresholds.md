@@ -24,6 +24,8 @@ The **precision–recall curve** visits the same thresholds and asks how clean t
 
 <div class="lab" data-lab="curves"></div>
 
+<details class="walk" id="walk-roc" data-walk="ml/roc"><summary>ROC and AUC: grade the ranking, not the threshold</summary></details>
+
 ## Which one for rare events?
 
 The usual advice is: when positives are rare, use precision and recall, because ROC looks too rosy. In 2024 McDermott and colleagues examined that advice and found the usual argument for it wrong. Both curves are built from the same thresholds. They differ in which mistakes they weigh most: average precision cares mainly about the top of the list, ROC AUC about every wrong pair equally.

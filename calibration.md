@@ -26,6 +26,8 @@ The machine in our crate has an ECE of 0.19<!--n:C.ece(y,s)=0.19-->, which is ba
 
 The repair is cheap. **Temperature scaling** divides all scores by one number, chosen on held-out data. It cannot change the order, so accuracy and AUC stay as they were.
 
+<details class="walk" id="walk-ece" data-walk="ml/ece"><summary>Calibration: does 80 % mean 80 %?</summary></details>
+
 ## Scores that reward honesty
 
 Suppose you are paid by your score. Should you say what you believe?

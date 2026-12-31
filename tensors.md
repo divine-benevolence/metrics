@@ -44,6 +44,8 @@ Each additional bit halves the step between neighbouring values, halves the erro
 
 With 4 bits, letting the grid reach to 2.5 σ gives 19.0 dB<!--n:V.bitdb(4,2.5)=19.0-->. Reaching to 5 σ wastes most of the steps on numbers that hardly occur, and gives 13.6 dB<!--n:V.bitdb(4,5)=13.6-->. For more, see the [quantization guide](https://divine-benevolence.github.io/quantization/).
 
+<details class="walk" id="walk-minmax" data-walk="calib/minmax"><summary>Min–max, per tensor: a conv weight from float32 to int8</summary></details>
+
 ## Finding the bad layer
 
 1. **Fix the input.** Same tokens, same seed, dropout off, evaluation mode.
